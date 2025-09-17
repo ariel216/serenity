@@ -1,0 +1,137 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "María González",
+      "email": "maria.gonzalez@email.com",
+      "phone": "+34 666 123 456",
+      "birthDate": "1985-03-15",
+      "address": "Calle Mayor 123, Madrid",
+      "registrationDate": "2023-01-15",
+      "totalVisits": 12,
+      "totalSpent": 1450.5,
+      "preferences": ["Masajes", "Faciales"],
+      "allergies": ["Ninguna"],
+      "notes": "Prefiere citas por la mañana"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Ruiz",
+      "email": "carlos.ruiz@email.com",
+      "phone": "+34 666 789 012",
+      "birthDate": "1978-07-22",
+      "address": "Avenida de la Paz 45, Madrid",
+      "registrationDate": "2023-02-20",
+      "totalVisits": 8,
+      "totalSpent": 980.0,
+      "preferences": ["Masajes deportivos"],
+      "allergies": ["Aceites cítricos"],
+      "notes": "Atleta profesional"
+    }
+  ],
+  "treatments": [
+    {
+      "id": 1,
+      "name": "Masaje Relajante",
+      "description": "Masaje completo para relajación y bienestar",
+      "duration": 60,
+      "price": 75.0,
+      "category": "Masajes",
+      "therapists": ["Ana López", "Carmen Silva"]
+    },
+    {
+      "id": 2,
+      "name": "Facial Hidratante",
+      "description": "Tratamiento facial para hidratar y rejuvenecer la piel",
+      "duration": 45,
+      "price": 65.0,
+      "category": "Faciales",
+      "therapists": ["Sofia Martín", "Carmen Silva"]
+    },
+    {
+      "id": 3,
+      "name": "Manicure y Pedicure",
+      "description": "Cuidado completo de manos y pies",
+      "duration": 90,
+      "price": 45.0,
+      "category": "Estética",
+      "therapists": ["Carmen Silva", "Sofia Martín"]
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "clientId": 1,
+      "treatmentId": 1,
+      "date": "2024-01-15",
+      "time": "09:00",
+      "therapist": "Ana López",
+      "status": "confirmed",
+      "notes": "Primera visita del mes",
+      "room": "Sala 1"
+    },
+    {
+      "id": 2,
+      "clientId": 2,
+      "treatmentId": 2,
+      "date": "2024-01-15",
+      "time": "10:30",
+      "therapist": "Sofia Martín",
+      "status": "pending",
+      "notes": "",
+      "room": "Sala 2"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Aceite de Masaje Relajante",
+      "category": "Aceites",
+      "currentStock": 25,
+      "minStock": 10,
+      "unitPrice": 15.5,
+      "supplier": "Aromatherapy Supplies",
+      "lastRestocked": "2024-01-10"
+    },
+    {
+      "id": 2,
+      "name": "Crema Hidratante Facial",
+      "category": "Cosméticos",
+      "currentStock": 8,
+      "minStock": 15,
+      "unitPrice": 32.0,
+      "supplier": "Beauty Products Co.",
+      "lastRestocked": "2024-01-05"
+    }
+  ],
+  "therapists": [
+    {
+      "id": 1,
+      "name": "Ana López",
+      "specialties": ["Masajes", "Aromaterapia"],
+      "phone": "+34 666 111 222",
+      "email": "ana.lopez@serenityspa.com",
+      "schedule": {
+        "monday": "09:00-17:00",
+        "tuesday": "09:00-17:00",
+        "wednesday": "09:00-17:00",
+        "thursday": "09:00-17:00",
+        "friday": "09:00-15:00"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sofia Martín",
+      "specialties": ["Faciales", "Estética"],
+      "phone": "+34 666 333 444",
+      "email": "sofia.martin@serenityspa.com",
+      "schedule": {
+        "monday": "10:00-18:00",
+        "tuesday": "10:00-18:00",
+        "wednesday": "10:00-18:00",
+        "thursday": "10:00-18:00",
+        "friday": "10:00-16:00"
+      }
+    }
+  ]
+}
